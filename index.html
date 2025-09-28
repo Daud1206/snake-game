@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Snake Game with Pause/Resume</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="game-container">
+    <div class="game-header">
+      <h1 class="game-title">🐍 Snake Game</h1>
+      <div class="score-display">
+        <span class="score-label">Score:</span>
+        <span id="score" class="score-value">0</span>
+      </div>
+    </div>
+    
+    <div class="canvas-wrapper">
+      <canvas id="gameCanvas" width="400" height="400"></canvas>
+      
+      <div id="gameOver" class="game-over hidden">
+        <h2>Game Over!</h2>
+        <p>Final Score: <span id="finalScore">0</span></p>
+        <button id="restartBtn" class="restart-btn">Play Again</button>
+      </div>
+      
+      <div id="pauseOverlay" class="pause-overlay hidden">
+        <h2>Game Paused</h2>
+        <p>Score: <span id="pauseScore">0</span></p>
+        <button id="resumeBtn" class="resume-btn">Resume</button>
+      </div>
+      
+      <div id="countdownOverlay" class="countdown-overlay hidden">
+        <h2 id="countdown">3</h2>
+      </div>
+    </div>
+
+    <div class="game-buttons">
+      <button id="pauseBtn" class="restart-btn">Pause</button>
+    </div>
+
+    <div class="controls">
+      <div class="mobile-controls">
+        <button class="control-btn up" id="upBtn">↑</button>
+        <div class="horizontal-controls">
+          <button class="control-btn left" id="leftBtn">←</button>
+          <button class="control-btn right" id="rightBtn">→</button>
+        </div>
+        <button class="control-btn down" id="downBtn">↓</button>
+      </div>
+    </div>
+
+    <div class="instructions">
+      <p>Use arrow keys or touch controls to move the snake</p>
+      <p>Press SPACE or the Pause button to pause/resume</p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
